@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { normalizeProfile, normalizeWebsite, parseArgs } from "./x-profile.js";
+import { normalizeProfile, normalizeWebsite, parseArgs } from "./x-profile.ts";
 
 test("parseArgs accepts get mode", () => {
   const result = parseArgs(["--get"]);

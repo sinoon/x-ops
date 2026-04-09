@@ -20,7 +20,7 @@ Use this skill when the user wants to repost one specific X/Twitter post from th
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-repost`
+`~/.local/bin/x-repost`
 
 Recommended usage:
 

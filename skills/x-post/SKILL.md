@@ -19,7 +19,7 @@ Use this skill when the user wants to publish a post on X/Twitter from this Mac.
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-post`
+`~/.local/bin/x-post`
 
 Recommended usage:
 

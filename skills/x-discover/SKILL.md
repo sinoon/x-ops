@@ -18,7 +18,7 @@ Use this skill when the user wants a shortlist of relevant X/Twitter posts to re
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-discover`
+`~/.local/bin/x-discover`
 
 Recommended usage:
 

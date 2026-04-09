@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
@@ -7,8 +7,8 @@ import path from "node:path";
 import process from "node:process";
 import { request as httpRequest } from "node:http";
 import { randomUUID } from "node:crypto";
-import { withActionLock } from "../../x-shared/scripts/action-lock.js";
-import { isCliEntry } from "../../x-shared/scripts/cli-entry.js";
+import { withActionLock } from "../../x-shared/scripts/action-lock.ts";
+import { isCliEntry } from "../../x-shared/scripts/cli-entry.ts";
 
 const COMPOSE_URL = "https://x.com/compose/post";
 const X_BEARER_TOKEN =

@@ -6,9 +6,9 @@ import path from "node:path";
 import { renderWrapper, syncWorkspace, type SyncConfig } from "../scripts/sync.ts";
 
 describe("renderWrapper", () => {
-  test("renders a node wrapper that forwards args", () => {
-    expect(renderWrapper("node", "/Users/bytedance/.codex/skills/x-post/scripts/x-post.js")).toBe(
-      "#!/bin/zsh\nexec node /Users/bytedance/.codex/skills/x-post/scripts/x-post.js \"$@\"\n"
+  test("renders a bun wrapper that forwards args for a TypeScript entry", () => {
+    expect(renderWrapper("bun", "/Users/bytedance/.codex/skills/x-post/scripts/x-post.ts")).toBe(
+      "#!/bin/zsh\nexec bun /Users/bytedance/.codex/skills/x-post/scripts/x-post.ts \"$@\"\n"
     );
   });
 
@@ -27,7 +27,7 @@ describe("syncWorkspace", () => {
     const binRoot = path.join(root, "bin");
     const skillDir = path.join(repoRoot, "skills", "x-post");
     mkdirSync(path.join(skillDir, "scripts"), { recursive: true });
-    writeFileSync(path.join(skillDir, "scripts", "x-post.js"), "console.log('ok');\n", "utf8");
+    writeFileSync(path.join(skillDir, "scripts", "x-post.ts"), "console.log('ok');\n", "utf8");
 
     const config: SyncConfig = {
       skills: ["x-post"],
@@ -35,8 +35,8 @@ describe("syncWorkspace", () => {
         {
           name: "x-post",
           skill: "x-post",
-          runtime: "node",
-          entry: "scripts/x-post.js"
+          runtime: "bun",
+          entry: "scripts/x-post.ts"
         }
       ]
     };
@@ -53,7 +53,7 @@ describe("syncWorkspace", () => {
 
     expect(readlinkSync(linkedSkillPath)).toBe(skillDir);
     expect(readFileSync(wrapperPath, "utf8")).toBe(
-      `#!/bin/zsh\nexec node ${path.join(linkedSkillPath, "scripts", "x-post.js")} "$@"\n`
+      `#!/bin/zsh\nexec bun ${path.join(linkedSkillPath, "scripts", "x-post.ts")} "$@"\n`
     );
     expect(result.linkedSkills).toEqual([linkedSkillPath]);
     expect(result.writtenWrappers).toEqual([wrapperPath]);

@@ -5,14 +5,14 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
-import { isCliEntry } from "./cli-entry.js";
+import { isCliEntry } from "./cli-entry.ts";
 
 test("isCliEntry matches when argv uses a symlinked path", () => {
   const root = mkdtempSync(path.join(tmpdir(), "x-cli-entry-"));
   const realDir = path.join(root, "real");
   const linkDir = path.join(root, "link");
-  const realFile = path.join(realDir, "entry.js");
-  const linkFile = path.join(linkDir, "entry.js");
+  const realFile = path.join(realDir, "entry.ts");
+  const linkFile = path.join(linkDir, "entry.ts");
 
   mkdirSync(realDir, { recursive: true });
   mkdirSync(linkDir, { recursive: true });

@@ -7,7 +7,7 @@ import {
   readCsv,
   resolveScreenName,
   rowToCsv
-} from "./x-log.js";
+} from "./x-log.ts";
 
 test("parseArgs defaults csv path to global state directory", () => {
   const result = parseArgs(["--show"]);

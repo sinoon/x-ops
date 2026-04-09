@@ -19,7 +19,7 @@ Use this skill when the user wants to follow a specific X/Twitter account from t
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-follow`
+`~/.local/bin/x-follow`
 
 Recommended usage:
 

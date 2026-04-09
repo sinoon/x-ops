@@ -22,8 +22,8 @@
     {
       "name": "x-discover",
       "skill": "x-discover",
-      "runtime": "node",
-      "entry": "scripts/x-discover.js"
+      "runtime": "bun",
+      "entry": "scripts/x-discover.ts"
     },
     {
       "name": "x-follow",
@@ -40,32 +40,32 @@
     {
       "name": "x-log",
       "skill": "x-log",
-      "runtime": "node",
-      "entry": "scripts/x-log.js"
+      "runtime": "bun",
+      "entry": "scripts/x-log.ts"
     },
     {
       "name": "x-plan",
       "skill": "x-plan",
-      "runtime": "node",
-      "entry": "scripts/x-plan.js"
+      "runtime": "bun",
+      "entry": "scripts/x-plan.ts"
     },
     {
       "name": "x-post",
       "skill": "x-post",
-      "runtime": "node",
-      "entry": "scripts/x-post.js"
+      "runtime": "bun",
+      "entry": "scripts/x-post.ts"
     },
     {
       "name": "x-profile",
       "skill": "x-profile",
-      "runtime": "node",
-      "entry": "scripts/x-profile.js"
+      "runtime": "bun",
+      "entry": "scripts/x-profile.ts"
     },
     {
       "name": "x-reply",
       "skill": "x-reply",
-      "runtime": "node",
-      "entry": "scripts/x-reply.js"
+      "runtime": "bun",
+      "entry": "scripts/x-reply.ts"
     },
     {
       "name": "x-repost",

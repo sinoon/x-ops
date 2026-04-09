@@ -19,7 +19,7 @@ Use this skill when the user wants to inspect or update their X/Twitter profile 
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-profile`
+`~/.local/bin/x-profile`
 
 Recommended usage:
 
@@ -30,7 +30,7 @@ x-profile --get
 ```bash
 x-profile --name "沧浪 | Codex Rate Watcher" \
   --bio "Building Codex Rate Watcher." \
-  --website "https://github.com/sinoon/codex-rate-watcher" \
+  --website "https://github.com/example/project" \
   --dry-run
 ```
 

@@ -19,7 +19,7 @@ Use this skill when the user wants to like one specific X/Twitter post from this
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-like`
+`~/.local/bin/x-like`
 
 Recommended usage:
 

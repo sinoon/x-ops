@@ -19,7 +19,7 @@ Use this skill when the user wants to execute a prepared batch of X/Twitter acti
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-day-run`
+`~/.local/bin/x-day-run`
 
 Recommended usage:
 

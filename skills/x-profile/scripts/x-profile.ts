@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 
 import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
@@ -7,7 +7,7 @@ import path from "node:path";
 import process from "node:process";
 import { request as httpRequest } from "node:http";
 import { randomUUID } from "node:crypto";
-import { isCliEntry } from "../../x-shared/scripts/cli-entry.js";
+import { isCliEntry } from "../../x-shared/scripts/cli-entry.ts";
 
 const SETTINGS_URL = "https://x.com/settings/profile";
 const X_BEARER_TOKEN =

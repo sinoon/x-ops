@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { buildXPostArgs, parseArgs } from "./x-reply.js";
+import { buildXPostArgs, parseArgs } from "./x-reply.ts";
 
 test("parseArgs accepts tweet URL in dry-run mode", () => {
   const result = parseArgs([

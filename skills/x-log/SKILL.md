@@ -19,7 +19,7 @@ Use this skill when the user wants to record or inspect a day-by-day X/Twitter g
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-log`
+`~/.local/bin/x-log`
 
 Recommended usage:
 
@@ -30,7 +30,7 @@ x-log --record --day 2 --main-posts 1 --replies-sent 6 --likes-sent 3 --reposts-
 ```
 
 ```bash
-x-log --record --screen-name CLang17792 --day 2 --main-posts 1 --replies-sent 6 --likes-sent 3 --reposts-sent 1 --follows-added 4
+x-log --record --screen-name example_user --day 2 --main-posts 1 --replies-sent 6 --likes-sent 3 --reposts-sent 1 --follows-added 4
 ```
 
 ```bash

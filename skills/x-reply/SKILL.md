@@ -19,7 +19,7 @@ Use this skill when the user wants to reply to an existing X/Twitter post from t
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-reply`
+`~/.local/bin/x-reply`
 
 Recommended usage:
 

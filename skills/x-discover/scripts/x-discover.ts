@@ -1,9 +1,9 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import process from "node:process";
-import { isCliEntry } from "../../x-shared/scripts/cli-entry.js";
+import { isCliEntry } from "../../x-shared/scripts/cli-entry.ts";
 
 const DEFAULT_PROFILE = "codex-growth";
 const PRESET_QUERIES = {

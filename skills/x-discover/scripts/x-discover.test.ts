@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 
-import { dedupeAndRankTweets, parseArgs, scoreTweet } from "./x-discover.js";
+import { dedupeAndRankTweets, parseArgs, scoreTweet } from "./x-discover.ts";
 
 test("parseArgs accepts repeated queries", () => {
   const result = parseArgs([

@@ -19,7 +19,7 @@ Use this skill when the user wants a concrete next-day X/Twitter action plan fro
 
 Global command path:
 
-`/Users/bytedance/.local/bin/x-plan`
+`~/.local/bin/x-plan`
 
 Recommended usage:
 

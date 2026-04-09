@@ -9,7 +9,7 @@ import {
   getDefaultLockPath,
   releaseActionLock,
   withActionLock
-} from "./action-lock.js";
+} from "./action-lock.ts";
 
 test("default lock path points to codex state directory", () => {
   assert.match(getDefaultLockPath(), /\/\.codex\/state\/x-growth\/browser-action\.lock$/);

@@ -1,11 +1,11 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 
 import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import path from "node:path";
 import process from "node:process";
-import { isCliEntry } from "../../x-shared/scripts/cli-entry.js";
+import { isCliEntry } from "../../x-shared/scripts/cli-entry.ts";
 
 const DEFAULT_CSV_PATH = path.join(
   homedir(),

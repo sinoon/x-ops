@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 
 import { spawnSync } from "node:child_process";
-import { withActionLock } from "../../x-shared/scripts/action-lock.js";
+import { withActionLock } from "../../x-shared/scripts/action-lock.ts";
 
 type Args = {
   tweetId: string;

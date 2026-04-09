@@ -7,7 +7,7 @@ import {
   normalizeTweetIdOrUrl,
   parseArgs,
   resolveMediaId
-} from "./x-post.js";
+} from "./x-post.ts";
 
 test("parseArgs accepts text plus dry-run", () => {
   const result = parseArgs(["--text", "hello world", "--dry-run"]);

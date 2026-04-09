@@ -1,4 +1,4 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 
 import { spawnSync } from "node:child_process";
 import { existsSync } from "node:fs";
@@ -6,12 +6,12 @@ import path from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
 
-import { normalizeTweetIdOrUrl } from "../../x-post/scripts/x-post.js";
-import { isCliEntry } from "../../x-shared/scripts/cli-entry.js";
+import { normalizeTweetIdOrUrl } from "../../x-post/scripts/x-post.ts";
+import { isCliEntry } from "../../x-shared/scripts/cli-entry.ts";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const X_POST_SCRIPT = path.resolve(__dirname, "../../x-post/scripts/x-post.js");
+const X_POST_SCRIPT = path.resolve(__dirname, "../../x-post/scripts/x-post.ts");
 
 function printUsageAndExit(code = 0) {
   const usage = `

@@ -5,7 +5,7 @@ import {
   buildPlan,
   inferPlanSlot,
   parseArgs
-} from "./x-plan.js";
+} from "./x-plan.ts";
 
 test("parseArgs defaults to global state csv and codex-growth discover profile", () => {
   const result = parseArgs([]);
