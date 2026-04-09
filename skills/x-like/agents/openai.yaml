@@ -1,0 +1,8 @@
+---
+interface:
+  display_name: "X 点赞"
+  short_description: "在本机给单条 X/Twitter 帖子点赞，支持 dry-run"
+  default_prompt: "Use $x-like to like one specific X/Twitter post from this Mac, reusing the current browser login state."
+
+policy:
+  allow_implicit_invocation: true

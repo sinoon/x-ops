@@ -1,0 +1,7 @@
+interface:
+  display_name: "X 发帖"
+  short_description: "在本机复用 bb-browser 登录态发 X/Twitter 帖子"
+  default_prompt: "Use $x-post to publish a post on X/Twitter from this Mac, optionally with one local image."
+
+policy:
+  allow_implicit_invocation: true

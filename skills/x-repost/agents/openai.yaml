@@ -1,0 +1,8 @@
+---
+interface:
+  display_name: "X 转发"
+  short_description: "在本机对单条 X/Twitter 帖子执行普通 repost，支持 dry-run"
+  default_prompt: "Use $x-repost to repost one specific X/Twitter post from this Mac, reusing the current browser login state."
+
+policy:
+  allow_implicit_invocation: true

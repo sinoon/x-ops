@@ -1,0 +1,7 @@
+interface:
+  display_name: "X 关注"
+  short_description: "在本机关注单个 X/Twitter 账号，支持 dry-run"
+  default_prompt: "Use $x-follow to follow a single X/Twitter account from this Mac, reusing the current browser login state."
+
+policy:
+  allow_implicit_invocation: true

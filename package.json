@@ -1,0 +1,10 @@
+{
+  "name": "x-ops",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "sync": "bun --bun scripts/sync.ts",
+    "install": "bun --bun scripts/install.ts"
+  }
+}

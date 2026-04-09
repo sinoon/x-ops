@@ -1,0 +1,7 @@
+interface:
+  display_name: "X 资料"
+  short_description: "在本机复用 bb-browser 登录态查看或更新 X/Twitter 个人资料"
+  default_prompt: "Use $x-profile to inspect or update the current X/Twitter profile from this Mac, including bio, display name, website, or a pinned post."
+
+policy:
+  allow_implicit_invocation: true

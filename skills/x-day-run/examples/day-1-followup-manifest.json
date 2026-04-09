@@ -1,0 +1,21 @@
+{
+  "actions": [
+    {
+      "type": "reply",
+      "tweetId": "2042162859983917506",
+      "text": "Yep. Subagents are basically a burn accelerator. Once I started tracking CURRENT / 7D / 30D usage, rate limits stopped feeling like a weird edge case and started feeling like an operating metric."
+    },
+    {
+      "type": "like",
+      "tweetId": "2042162859983917506"
+    },
+    {
+      "type": "repost",
+      "tweetId": "2042165667877499195"
+    },
+    {
+      "type": "follow",
+      "screenName": "chemeris"
+    }
+  ]
+}

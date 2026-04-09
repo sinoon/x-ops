@@ -1,0 +1,7 @@
+interface:
+  display_name: "X 回复"
+  short_description: "在本机回复指定 X/Twitter 帖子，可选带一张本地图片"
+  default_prompt: "Use $x-reply to reply to a specific X/Twitter post from this Mac, reusing the current browser login state."
+
+policy:
+  allow_implicit_invocation: true

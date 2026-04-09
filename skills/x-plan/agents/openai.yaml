@@ -1,0 +1,7 @@
+interface:
+  display_name: "X 计划"
+  short_description: "根据增长台账和最新 shortlist 生成次日 X/Twitter 行动计划"
+  default_prompt: "Use $x-plan to generate the next-day X/Twitter growth plan from the current ledger and a fresh shortlist."
+
+policy:
+  allow_implicit_invocation: true

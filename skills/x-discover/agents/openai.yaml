@@ -1,0 +1,7 @@
+interface:
+  display_name: "X 发现"
+  short_description: "在本机用 X 搜索结果筛值得回复或关注的帖子 shortlist"
+  default_prompt: "Use $x-discover to find a shortlist of relevant X/Twitter posts to reply to or accounts to follow, using the current browser login state."
+
+policy:
+  allow_implicit_invocation: true

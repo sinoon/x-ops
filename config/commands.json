@@ -1,0 +1,77 @@
+{
+  "skills": [
+    "x-day-run",
+    "x-discover",
+    "x-follow",
+    "x-like",
+    "x-log",
+    "x-plan",
+    "x-post",
+    "x-profile",
+    "x-reply",
+    "x-repost",
+    "x-shared"
+  ],
+  "commands": [
+    {
+      "name": "x-day-run",
+      "skill": "x-day-run",
+      "runtime": "bun",
+      "entry": "scripts/x-day-run.ts"
+    },
+    {
+      "name": "x-discover",
+      "skill": "x-discover",
+      "runtime": "node",
+      "entry": "scripts/x-discover.js"
+    },
+    {
+      "name": "x-follow",
+      "skill": "x-follow",
+      "runtime": "bun",
+      "entry": "scripts/x-follow.ts"
+    },
+    {
+      "name": "x-like",
+      "skill": "x-like",
+      "runtime": "bun",
+      "entry": "scripts/x-like.ts"
+    },
+    {
+      "name": "x-log",
+      "skill": "x-log",
+      "runtime": "node",
+      "entry": "scripts/x-log.js"
+    },
+    {
+      "name": "x-plan",
+      "skill": "x-plan",
+      "runtime": "node",
+      "entry": "scripts/x-plan.js"
+    },
+    {
+      "name": "x-post",
+      "skill": "x-post",
+      "runtime": "node",
+      "entry": "scripts/x-post.js"
+    },
+    {
+      "name": "x-profile",
+      "skill": "x-profile",
+      "runtime": "node",
+      "entry": "scripts/x-profile.js"
+    },
+    {
+      "name": "x-reply",
+      "skill": "x-reply",
+      "runtime": "node",
+      "entry": "scripts/x-reply.js"
+    },
+    {
+      "name": "x-repost",
+      "skill": "x-repost",
+      "runtime": "bun",
+      "entry": "scripts/x-repost.ts"
+    }
+  ]
+}

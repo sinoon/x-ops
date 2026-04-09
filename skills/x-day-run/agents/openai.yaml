@@ -1,0 +1,8 @@
+---
+interface:
+  display_name: "X 批量执行"
+  short_description: "串行执行一批 X/Twitter 动作，避免共享浏览器串台"
+  default_prompt: "Use $x-day-run to execute a prepared manifest of X/Twitter actions from this Mac in a stable serialized order."
+
+policy:
+  allow_implicit_invocation: true
